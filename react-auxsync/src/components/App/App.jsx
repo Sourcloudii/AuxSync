@@ -14,7 +14,9 @@ import { Header } from "../shared/Header/Header";
 import { Main } from "../Home/Main/Main";
 import { Room } from "../Room/Room";
 import { Lobby } from "../Lobby/Lobby";
+import { Footer } from "../Home/Footer/Footer";
 import { JoinModal } from "../Home/JoinModal/JoinModal";
+import { GiphyAttribution } from "../shared/GiphyAttribution/GiphyAttribution";
 import { FallingGifs } from "./FallingGifs";
 
 import { useTrendingGifs } from "../../utils/gifFunctions/useTrendingGifs";
@@ -173,6 +175,11 @@ function App() {
                 />
               </Routes>
             </div>
+            {location.pathname === "/" ? (
+              <Footer />
+            ) : (
+              <GiphyAttribution className="page__giphy-badge" />
+            )}
             <JoinModal
               preventDefault={preventDefault}
               closeModal={closeModal}

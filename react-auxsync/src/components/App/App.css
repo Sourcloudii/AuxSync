@@ -34,6 +34,14 @@
   scrollbar-color: #00000040 transparent;
 }
 
+.page__giphy-badge {
+  position: absolute;
+  bottom: 3px;
+  right: max(20px, env(safe-area-inset-right));
+  display: flex;
+  font-size: 11px;
+}
+
 .falling-gifs {
   position: relative;
   height: 100%;

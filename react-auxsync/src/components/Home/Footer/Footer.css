@@ -1,0 +1,16 @@
+.footer {
+  display: flex;
+  justify-content: center;
+  flex-shrink: 0;
+  padding-top: clamp(6px, 1vh, 12px);
+}
+
+.footer__text {
+  font-size: clamp(11px, min(1vw, 1.8vh), 13px);
+  color: #000000a6;
+  text-align: center;
+}
+
+.footer__giphy {
+  margin-left: 4px;
+}
